@@ -1,0 +1,8 @@
+fastapi[all]          # Web framework
+uvicorn               # ASGI server to run the app
+twilio                # Official Twilio SDK
+langchain             # AI orchestration
+langchain-openai      # Specific wrapper for OpenAI
+sqlmodel              # Modern SQL toolkit (best for FastAPI)
+python-dotenv         # Manages your .env file
+langchain-google-genai # Specific wrapper for Google Gemini API
